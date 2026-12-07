@@ -148,4 +148,8 @@ A selection of photos from my personal gallery.
   <tr>
     <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/86730431_2590672734591464_5045369155730014208_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/86730431_2590672734591464_5045369155730014208_n.jpg" width="260" alt="Gallery photo 7" /></a></td>
   </tr>
+  <tr>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/496933705_4150768211915234_7272396727535620934_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/496933705_4150768211915234_7272396727535620934_n.jpg" width="260" alt="Gallery photo 8" /></a></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/654086405602730023.jpeg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/654086405602730023.jpeg" width="260" alt="Gallery photo 9" /></a></td>
+  </tr>
 </table>
