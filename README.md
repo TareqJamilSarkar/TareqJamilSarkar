@@ -129,3 +129,23 @@ Explore my repositories, language breakdown, and contribution history on [my Git
 </div>
 
 <img src="./assets/profile-footer.svg" width="100%" alt="Animated closing message: keep building with purpose" />
+
+## Gallery
+
+A selection of photos from my personal gallery.
+
+<table>
+  <tr>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/432980034_3758539827804743_1719441451424530803_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/432980034_3758539827804743_1719441451424530803_n.jpg" width="260" alt="Gallery photo 1" /></a></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/474183414_4028407530817970_1806710749325776483_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/474183414_4028407530817970_1806710749325776483_n.jpg" width="260" alt="Gallery photo 2" /></a></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/480460594_4049767628681960_2206367252971015156_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/480460594_4049767628681960_2206367252971015156_n.jpg" width="260" alt="Gallery photo 3" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/495575536_4140615299597192_7690409227492642795_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/495575536_4140615299597192_7690409227492642795_n.jpg" width="260" alt="Gallery photo 4" /></a></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/502491813_4162785387380183_5984970783084880741_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/502491813_4162785387380183_5984970783084880741_n.jpg" width="260" alt="Gallery photo 5" /></a></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/78409005_2515307618794643_926234706976964608_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/78409005_2515307618794643_926234706976964608_n.jpg" width="260" alt="Gallery photo 6" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/86730431_2590672734591464_5045369155730014208_n.jpg"><img src="https://raw.githubusercontent.com/TareqJamilSarkar/TareqJamilSarkar/main/assets/86730431_2590672734591464_5045369155730014208_n.jpg" width="260" alt="Gallery photo 7" /></a></td>
+  </tr>
+</table>
