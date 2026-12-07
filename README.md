@@ -103,12 +103,7 @@ GPA: **5.00 / 5.00**
 
 ## GitHub Activity
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TareqJamilSarkar&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=7C83FD&text_color=E6EDF3" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TareqJamilSarkar&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=E6EDF3&langs_count=8" alt="Most used languages on GitHub" />
-
-</div>
+Explore my repositories, language breakdown, and contribution history on [my GitHub profile](https://github.com/TareqJamilSarkar).
 
 ## Connect
 
