@@ -56,7 +56,7 @@ I like bringing ideas from concept to implementation: understanding a problem, c
 ### Total Professional Experience
 
 <div align="center">
-  <img src="./assets/profile-experience.svg" width="720" alt="Animated professional experience counter: 1 year, 5 months and 6 days as of December 7, 2026, calculated from July 1, 2025" />
+  <img src="./assets/profile-experience.svg" width="560" alt="Animated professional experience counter: 1 year, 5 months and 6 days as of December 7, 2026, calculated from July 1, 2025" />
 </div>
 
 ## Selected Projects
