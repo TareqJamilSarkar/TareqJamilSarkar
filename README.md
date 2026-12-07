@@ -1,12 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:14213D,100:00D4FF&height=200&section=header&text=MD%20TAREQ%20JAMIL%20SARKAR&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20WEB%20DEVELOPER%20%7C%20DATA%20ANALYST%20%7C%20COMPETITIVE%20PROGRAMMER&descSize=13&descAlignY=60&animation=fadeIn" alt="MD Tareq Jamil Sarkar — Full Stack Web Developer, Data Analyst and Competitive Programmer" />
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=760&lines=Turning+ideas+into+useful+software;Building+web+applications+with+purpose;Learning%2C+solving%2C+and+shipping+every+day" alt="Animated introduction" />
-</a>
-
-<br/><br/>
+<img src="./assets/profile-hero.svg" width="100%" alt="Animated profile banner for Md Tareq Jamil Sarkar, Software Engineer" />
 
 <a href="https://tareqjamilsarkar.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-00B8D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:tareqjamilsarkar@gmail.com"><img src="https://img.shields.io/badge/EMAIL-6C63FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -25,6 +19,8 @@
 Hello! I'm **Md Tareq Jamil Sarkar**, a Computer Science and Engineering graduate from Bangladesh. I work as a **Full Stack Web Developer** and enjoy building practical software, solving programming problems, and exploring data analytics and machine learning.
 
 I like bringing ideas from concept to implementation: understanding a problem, choosing a suitable approach, and creating useful, maintainable solutions.
+
+<img src="./assets/profile-focus.svg" width="100%" alt="Animated engineering principles: engineer with intent, build for people, improve every iteration" />
 
 - **Current role:** Full Stack Web Developer at Adventure Soft
 - **Education:** BSc in Computer Science & Engineering, AIUB
@@ -126,4 +122,4 @@ Explore my repositories, language breakdown, and contribution history on [my Git
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,55:14213D,100:080B16&height=110&section=footer" alt="Profile footer" />
+<img src="./assets/profile-footer.svg" width="100%" alt="Animated closing message: keep building with purpose" />

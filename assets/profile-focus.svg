@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering principles</title>
+  <desc id="desc">Three principles: engineer with intent, build for people, improve every iteration.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101c2b"/>
+      <stop offset="1" stop-color="#0b121d"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00d4ff" stop-opacity=".08"/>
+      <stop offset=".5" stop-color="#00d4ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#8b7bff" stop-opacity=".12"/>
+    </linearGradient>
+    <style>
+      .glint { animation: sweep 5s ease-in-out infinite; }
+      .dot { animation: breathe 2.4s ease-in-out infinite; }
+      @keyframes sweep { 0%,100% { opacity: .15; transform: translateX(-8px); } 50% { opacity: .8; transform: translateX(8px); } }
+      @keyframes breathe { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <g transform="translate(0 8)">
+      <rect x="4" y="4" width="382" height="108" rx="14" fill="url(#card)" stroke="url(#stroke)"/>
+      <path d="M22 5H368" stroke="#00d4ff" stroke-opacity=".4" stroke-width="2" class="glint"/>
+      <circle cx="34" cy="39" r="5" fill="#00d4ff" class="dot"/>
+      <text x="52" y="44" fill="#7ddfff" font-size="12" font-weight="600" letter-spacing="2">01 / ENGINEERING</text>
+      <text x="28" y="80" fill="#f1f6fc" font-size="19" font-weight="600">Engineer with intent</text>
+      <text x="28" y="99" fill="#96a9be" font-size="12">Clear thinking. Maintainable solutions.</text>
+    </g>
+    <g transform="translate(408 8)">
+      <rect x="4" y="4" width="382" height="108" rx="14" fill="url(#card)" stroke="url(#stroke)"/>
+      <path d="M22 5H368" stroke="#00d4ff" stroke-opacity=".4" stroke-width="2" class="glint" style="animation-delay:.7s"/>
+      <circle cx="34" cy="39" r="5" fill="#8b7bff" class="dot" style="animation-delay:.6s"/>
+      <text x="52" y="44" fill="#a9a0ff" font-size="12" font-weight="600" letter-spacing="2">02 / IMPACT</text>
+      <text x="28" y="80" fill="#f1f6fc" font-size="19" font-weight="600">Build for people</text>
+      <text x="28" y="99" fill="#96a9be" font-size="12">Useful products, grounded in real needs.</text>
+    </g>
+    <g transform="translate(816 8)">
+      <rect x="4" y="4" width="382" height="108" rx="14" fill="url(#card)" stroke="url(#stroke)"/>
+      <path d="M22 5H368" stroke="#00d4ff" stroke-opacity=".4" stroke-width="2" class="glint" style="animation-delay:1.4s"/>
+      <circle cx="34" cy="39" r="5" fill="#52d9a0" class="dot" style="animation-delay:1.2s"/>
+      <text x="52" y="44" fill="#75e8b3" font-size="12" font-weight="600" letter-spacing="2">03 / GROWTH</text>
+      <text x="28" y="80" fill="#f1f6fc" font-size="19" font-weight="600">Improve every iteration</text>
+      <text x="28" y="99" fill="#96a9be" font-size="12">Learn continuously. Ship with care.</text>
+    </g>
+  </g>
+</svg>

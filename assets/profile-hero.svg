@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Md Tareq Jamil Sarkar — Software Engineer</title>
+  <desc id="desc">A dark, animated software engineering profile banner with a glowing cyan grid, code panel, and highlighted message.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset=".55" stop-color="#101b2d"/>
+      <stop offset="1" stop-color="#09121d"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00d4ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#8b7bff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#00c8ff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#00c8ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#77c9ec" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .pulse { animation: pulse 4s ease-in-out infinite; }
+      .scan { animation: scan 7s linear infinite; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      .line1 { animation: reveal 9s ease-in-out infinite; }
+      .line2 { animation: reveal 9s 3s ease-in-out infinite; opacity: 0; }
+      .line3 { animation: reveal 9s 6s ease-in-out infinite; opacity: 0; }
+      @keyframes pulse { 0%,100% { opacity: .45; transform: scale(.96); } 50% { opacity: .9; transform: scale(1.04); } }
+      @keyframes scan { from { transform: translateX(-220px); } to { transform: translateX(1220px); } }
+      @keyframes blink { 0%,45% { opacity: 1; } 46%,100% { opacity: .15; } }
+      @keyframes reveal { 0%,4% { opacity: 0; transform: translateY(5px); } 10%,27% { opacity: 1; transform: translateY(0); } 34%,100% { opacity: 0; transform: translateY(-4px); } }
+    </style>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <ellipse cx="290" cy="170" rx="400" ry="260" fill="url(#glow)" class="pulse"/>
+  <path d="M0 1H1200" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M0 359H1200" stroke="url(#edge)" stroke-width="2"/>
+  <g opacity=".6">
+    <circle cx="1020" cy="76" r="44" fill="none" stroke="#00d4ff" stroke-opacity=".2"/>
+    <circle cx="1020" cy="76" r="29" fill="none" stroke="#8b7bff" stroke-opacity=".32" stroke-dasharray="3 7"/>
+    <circle cx="1020" cy="76" r="4" fill="#00d4ff" filter="url(#soft-glow)"/>
+    <circle cx="116" cy="276" r="2" fill="#00d4ff" class="pulse"/>
+    <circle cx="579" cy="73" r="2" fill="#8b7bff" class="pulse"/>
+  </g>
+  <g font-family="JetBrains Mono, Consolas, monospace">
+    <text x="76" y="71" fill="#72dfff" font-size="13" letter-spacing="3">SOFTWARE ENGINEER  /  BANGLADESH</text>
+    <text x="72" y="137" fill="#f3f7ff" font-family="Inter, Segoe UI, sans-serif" font-size="43" font-weight="700" letter-spacing=".3">MD TAREQ JAMIL SARKAR</text>
+    <text x="76" y="174" fill="#a9bbd0" font-family="Inter, Segoe UI, sans-serif" font-size="17">Full Stack Web Developer · CSE Graduate</text>
+    <text x="77" y="237" fill="#00d4ff" font-size="12" letter-spacing="2">FOCUS</text>
+    <text x="77" y="267" fill="#ecf7ff" font-size="17" font-weight="600" class="line1">BUILDING SOFTWARE THAT SOLVES REAL PROBLEMS</text>
+    <text x="77" y="267" fill="#ecf7ff" font-size="17" font-weight="600" class="line2">THOUGHTFUL ENGINEERING. PRACTICAL RESULTS.</text>
+    <text x="77" y="267" fill="#ecf7ff" font-size="17" font-weight="600" class="line3">LEARN. BUILD. ITERATE.</text>
+    <rect x="77" y="288" width="9" height="18" rx="1" fill="#00d4ff" class="blink"/>
+    <text x="103" y="302" fill="#7f93aa" font-size="11">OPEN TO IDEAS, COLLABORATION &amp; CHALLENGES</text>
+  </g>
+  <g transform="translate(740 112)">
+    <rect width="388" height="178" rx="12" fill="#07101b" fill-opacity=".92" stroke="#53718b" stroke-opacity=".5"/>
+    <path d="M0 36H388" stroke="#53718b" stroke-opacity=".35"/>
+    <circle cx="19" cy="18" r="4" fill="#ff6f7d"/>
+    <circle cx="34" cy="18" r="4" fill="#f2c56b"/>
+    <circle cx="49" cy="18" r="4" fill="#52d9a0"/>
+    <text x="67" y="22" fill="#8095aa" font-family="monospace" font-size="10">engineer.ts</text>
+    <g font-family="JetBrains Mono, Consolas, monospace" font-size="12">
+      <text x="22" y="66" fill="#c792ea">const</text><text x="66" y="66" fill="#e6edf3"> mindset = {</text>
+      <text x="40" y="91" fill="#82aaff">  curiosity:</text><text x="132" y="91" fill="#c3e88d"> true,</text>
+      <text x="40" y="116" fill="#82aaff">  quality:</text><text x="116" y="116" fill="#c3e88d"> "intentional",</text>
+      <text x="40" y="141" fill="#82aaff">  growth:</text><text x="108" y="141" fill="#c3e88d"> "continuous"</text>
+      <text x="22" y="163" fill="#e6edf3">};</text>
+      <circle cx="52" cy="158" r="2" fill="#00d4ff" class="pulse"/>
+    </g>
+  </g>
+  <rect x="0" y="0" width="2" height="360" fill="#00d4ff" opacity=".7" class="scan"/>
+</svg>
