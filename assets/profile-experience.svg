@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="270" viewBox="0 0 420 270" role="img" aria-labelledby="title desc">
+  <title id="title">Professional experience: 1 year, 5 months, 6 days</title>
+  <desc id="desc">Animated professional experience card, calculated from July 1, 2025 through December 7, 2026.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111d2c"/>
+      <stop offset="1" stop-color="#090f19"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00d4ff" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#00d4ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#9b83ff" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00d4ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00d4ff"/>
+      <stop offset="1" stop-color="#9b83ff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      .sweep { animation: sweep 4.8s ease-in-out infinite; }
+      .orbit { transform-origin: 366px 43px; animation: orbit 9s linear infinite; }
+      .meter { animation: meter 3.2s ease-in-out infinite alternate; transform-origin: 32px 224px; }
+      @keyframes pulse { 0%,100% { opacity: .48; } 50% { opacity: 1; } }
+      @keyframes sweep { 0%,100% { opacity: .15; transform: translateX(-10px); } 50% { opacity: .8; transform: translateX(10px); } }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @keyframes meter { from { transform: scaleX(.78); opacity: .55; } to { transform: scaleX(1); opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="418" height="268" rx="18" fill="url(#card)" stroke="#42546a" stroke-opacity=".72"/>
+  <path d="M22 2H398" stroke="url(#edge)" stroke-width="2" class="sweep"/>
+  <circle cx="366" cy="43" r="20" fill="none" stroke="#62dfff" stroke-opacity=".2"/>
+  <circle cx="366" cy="43" r="13" fill="none" stroke="#9b83ff" stroke-opacity=".5" stroke-dasharray="2 5"/>
+  <circle cx="366" cy="30" r="2.5" fill="#00d4ff" filter="url(#glow)" class="orbit"/>
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="28" y="45" fill="#91a8bf" font-size="12" font-weight="600" letter-spacing="2.1">CAREER TIMELINE</text>
+    <text x="28" y="83" fill="#f3f7fc" font-size="19" font-weight="700">Professional Experience</text>
+    <text x="28" y="108" fill="#8499af" font-size="12">Continuous across the roles listed</text>
+    <path d="M28 126H392" stroke="#35465a"/>
+    <g text-anchor="middle">
+      <text x="88" y="174" fill="#00d4ff" font-size="35" font-weight="700" class="pulse">1</text>
+      <text x="88" y="196" fill="#b5c5d6" font-size="12" letter-spacing="1.1">YEAR</text>
+      <text x="210" y="174" fill="#a99aff" font-size="35" font-weight="700" class="pulse" style="animation-delay:.45s">5</text>
+      <text x="210" y="196" fill="#b5c5d6" font-size="12" letter-spacing="1.1">MONTHS</text>
+      <text x="332" y="174" fill="#5be0ae" font-size="35" font-weight="700" class="pulse" style="animation-delay:.9s">6</text>
+      <text x="332" y="196" fill="#b5c5d6" font-size="12" letter-spacing="1.1">DAYS</text>
+    </g>
+    <circle cx="28" cy="224" r="3" fill="#00d4ff" filter="url(#glow)" class="pulse"/>
+    <path d="M38 224H392" stroke="#243449" stroke-width="2"/>
+    <path d="M38 224H392" stroke="url(#beam)" stroke-width="2" class="meter"/>
+    <text x="28" y="250" fill="#90a4b9" font-size="11">AS OF 07 DEC 2026</text>
+    <text x="392" y="250" fill="#60768d" font-size="10" text-anchor="end">STARTED 01 JUL 2025</text>
+  </g>
+</svg>
