@@ -47,25 +47,17 @@ I like bringing ideas from concept to implementation: understanding a problem, c
 
 ## Professional Experience
 
-<table width="100%">
-  <tr>
-    <td width="70%" valign="top">
-      <table width="100%">
-        <thead>
-          <tr><th>Organization</th><th>Role</th><th>Period</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>Adventure Soft</strong></td><td>Full Stack Web Developer</td><td>May 2026 – Present</td></tr>
-          <tr><td><strong>Qubit Cloud IT</strong></td><td>Web Developer</td><td>November 2025 – April 2026</td></tr>
-          <tr><td><strong>Time and Technology</strong></td><td>Web Developer Intern</td><td>July 2025 – October 2025</td></tr>
-        </tbody>
-      </table>
-    </td>
-    <td width="30%" valign="top">
-      <img src="./assets/profile-experience.svg" width="100%" alt="Animated professional experience counter: 1 year, 5 months and 6 days as of December 7, 2026, calculated from July 1, 2025" />
-    </td>
-  </tr>
-</table>
+| Organization | Role | Period |
+|---|---|---|
+| **Adventure Soft** | Full Stack Web Developer | May 2026 – Present |
+| **Qubit Cloud IT** | Web Developer | November 2025 – April 2026 |
+| **Time and Technology** | Web Developer Intern | July 2025 – October 2025 |
+
+### Total Professional Experience
+
+<div align="center">
+  <img src="./assets/profile-experience.svg" width="100%" alt="Animated professional experience counter: 1 year, 5 months and 6 days as of December 7, 2026, calculated from July 1, 2025" />
+</div>
 
 ## Selected Projects
 
